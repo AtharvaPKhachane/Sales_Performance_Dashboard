@@ -131,7 +131,7 @@ AVERAGEX(
 # 🖼️ Dashboard Preview
 
 ## Main Dashboard
-![Dashboard Screenshot](Screenshots/Dashboard_Full.png)
+![Dashboard Screenshot](Sales_Performance_Dashboard )
 
 ---
 
