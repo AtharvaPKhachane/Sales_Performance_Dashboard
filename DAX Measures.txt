@@ -1,0 +1,19 @@
+Total Sales = SUM(Sales[Sales])
+
+Previous Year Sales =
+CALCULATE([Total Sales], SAMEPERIODLASTYEAR(DateTable[Date]))
+
+YoY Growth % =
+DIVIDE([Total Sales]-[Previous Year Sales],[Previous Year Sales])
+
+MoM Growth % =
+VAR PrevMonth =
+CALCULATE([Total Sales], DATEADD(DateTable[Date],-1,MONTH))
+RETURN
+DIVIDE([Total Sales]-PrevMonth,PrevMonth)
+
+Rolling Avg =
+AVERAGEX(
+    DATESINPERIOD(DateTable[Date],MAX(DateTable[Date]),-3,MONTH),
+    [Total Sales]
+)

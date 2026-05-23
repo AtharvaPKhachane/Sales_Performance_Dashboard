@@ -1,0 +1,16 @@
+Primary Blue: #118DFF
+Dark Blue: #1F3A5F
+Medium Blue: #4A90E2
+Light Blue: #D9ECFF
+
+Dashboard Background: #F5F7FA
+Card Background: #FFFFFF
+Visual Background: #FAFAFA
+
+Primary Text: #2B2B2B
+Secondary Text: #6B6B6B
+Muted Text: #9E9E9E
+
+Positive Growth: #28A745
+Negative Growth: #DC3545
+Warning: #FFC107
